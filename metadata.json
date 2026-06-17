@@ -1,0 +1,6 @@
+{
+  "name": "Resume Critic & Tech Guide",
+  "description": "Professional recruiter-style resume scorer, keyword optimizer, bullet feedback editor, and comprehensive implementation guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
